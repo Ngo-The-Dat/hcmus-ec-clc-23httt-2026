@@ -16,7 +16,7 @@ export const Pages: React.FC = () => {
           <NavBar />
           <Routes>
             <Route index element={<Home />} />
-            <Route path="/products" element={<Products />} />
+            <Route path="/products/*" element={<Products />} />
             <Route path="/about" element={<About />} />
           </Routes>
         </BrowserRouter>
